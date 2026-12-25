@@ -9,10 +9,12 @@ ifeval::["{backend}" == "pdf"]
 == Mohammad Hewedy http://mhewedy.github.io/cv.html[icon:globe-africa[0.5x],role=external,window=_blank]
 endif::[]
 
-=== Technical Leader and Solutions Architect
+=== Engineering Manager and Solutions Architect
 
-A confident, self-motivated software Lead, Manager and Architect with more than 18 years of experience in Software Engineering and Architecture.
-A deep researcher and a passionate learner in every aspect of his life, with good analytical and verbal skills. +
+Engineering leader with more than 18 years of experience in Software Engineering and Architecture,
+guiding teams, shaping technical strategy and aligning engineering outcomes with business goals.
+I manage cross-functional engineering and QA teams, and translate business needs into scalable architectures,
+clear priorities and predictable delivery, across government, payments and large-scale data platforms. +
  +
 *Contributor* icon:github[] to a number of Open Source projects including
 https://github.com/search?q=org%3Aspring-projects%20Mohammad%20Hewedy&type=code[`Spring framework`,role=external,window=_blank] 
@@ -35,8 +37,7 @@ mhewedy@gmail.com
 
 === Work Experience
 
-==== Solutions Architect / Tech Lead
-===== Elm
+==== Elm
 __Nov 2013 – Present +
 Riyadh, Saudi Arabia__
 
@@ -45,8 +46,14 @@ secure electronic services and has been in existence since 1988 as a technical r
 the Saudi Ministry of Interior. +
 Designing and implementing government services while practicing agile methodology to achieve high velocity in delivery in multiple projects.
 
+===== Senior Principal (June 2025 – Present), Principal (March 2021 – June 2025)
+
+Architecting systems and managing development and testing teams, in B2G, B2B and B2B2C domains.
+
 Mazadat::
-An e-auction service that is provided to one of ELM clients. it is built on top of many successful systems built by ELM.
+An e-auction service provided to one of Elm's clients. It is built on top of many successful systems built by ELM.
+It is a high-availability, real-time car auction platform for businesses and consumers,
+integrated with external systems including payment gateways, and optimized for peak traffic.
 +
 The system is built and deployed on OCP and built-in Paas Services provided by the Platform Engineering team in coordination with Delivery teams.
 
@@ -62,17 +69,16 @@ Participating in the architecture, design, and implementation of the Tamm Platfo
 - Participated in the Architecture and Design of the Tamm Platform.
 - Created a custom `s2i` builder image for `jdk15` on top of the `Openshift`.
 
-Architecture and Presales Team::
+===== Presales Associate Architect (October 2019 – March 2021)
+
 Working on the Technical presales team to design, document, architect, and price software solutions as a response to RFPs. +
 Successfully delivered multiple winning proposals.
+
+===== Associate Technical Consultant (April 2015 – October 2019)
 
 Muqeem::
 Muqeem service allows organizations to review its resident workers data and complete their transactions online, anytime and anywhere. + 
 We've built the next generation of Muqeem based on the __Microservice Architecture__ using Spring Cloud.
-
-Marine::
-A portal for Public Transport Authority (PTA), it is used to give permission and register activities related to the Marine section in PTA,
-My role mainly to integrate with Elm Billing System and PTA billing System.
 
 Mojaz::
 A Portal that allows public users to query about car history (including accident history) and print a full report about it, My role mainly to integrate with Elm Billing System.
@@ -81,90 +87,65 @@ ETV::
 A portal for Saudi Commission for Tourism & National Heritage (SCTH), that allows Umrah visa holder to do tourism activities after finishing
 the Umrah program by changing the sponsor. (Many integrations with NIC, Sejel is being included)
 
-Basher::
-Basher service allows traffic officers from registring accidents and violations and queries about them.
+Marine::
+A portal for Public Transport Authority (PTA), it is used to give permission and register activities related to the Marine section in PTA,
+My role mainly to integrate with Elm Billing System and PTA billing System.
 
-.Technologies used including
-`Java`, `Kotlin`, `Spring framework`, `Spring Boot`, `Spring Cloud`, `Netflix OSS`, `Hibernate`, `EJB`, `PrimeFaces`,
+===== Senior Solutions Developer (November 2013 – April 2015)
+
+Basher::
+Basher service allows traffic officers to register accidents and violations and query them.
+
+.Technologies used at Elm, including
+`Java`, `Kotlin`, `Kotlin Multiplatform`, `Spring framework`, `Spring Boot`, `Spring Cloud`, `Netflix OSS`, `Hibernate`, `EJB`, `PrimeFaces`,
 `Angularjs`, `Angular`, `Redis`, `RabbitMQ`, `Apache Camel`, `Apache CXF` , `Apache Tomcat`, `JBoss AS`, `KeyCloak (IdM)`, `3Scale`,
 `Openshift`, `SQL Server`,  `Bitbucket`, `JIRA`, `Bamboo`, `Jenkins`, `ArgoCD`, `helm` and `IBM RTC`.
 
-==== Software Engineer / Team Leader
-===== SiliconExpert Technologies - an Arrow Electronics Company
-__Nov 2010 – Nov 2013 +
+==== SiliconExpert Technologies - an Arrow Electronics Company
+===== Software Team Lead
+__Oct 2010 – Nov 2013 +
 Cairo, Egypt__
 
-Headquartered in Santa Clara, is a leading supplier and innovator of
-best-in-class products and services for enterprise-wide electronic parts
-management. Customers are: Avago, Exar, Avnet, Arrow, RS, NASA, Dell,
-Rockwell, and Toshiba. +
-I am working directory with our BA to analyze customer requirements
-and find rapid solutions for customers continuously requests. +
+Software Team Lead (June 2013 – Nov 2013), Senior Software Engineer (June 2012 – May 2013), Software Engineer (Oct 2010 – June 2012).
 
-Modifying Spark (XMPP client)::
-Spark is an Open Source, cross-platform Jabber (`XMPP`) client optimized
-for businesses and organizations. I was responsible for modifying the
-app and deliver a windows installation package using install4j/IzPack.
+Headquartered in Santa Clara, a leading supplier and innovator of electronic parts data and management solutions, with customers such as Avago, Exar, Avnet, Arrow, RS, NASA, Dell, Rockwell and Toshiba.
+Worked directly with the business analyst to analyze customer requirements and deliver rapid solutions for their continuous requests.
 
-Arrow Mobile App::
-Arrow inc. www.arrow.com is the company that acquired SiliconExpert. +
-I am acting as a project leader to provide Arrow inc with `iOS` and
-`Android` Mobile Apps. +
-We are building native mobile apps and building a JSON aggregator
-Service to call existing modules and provide the functionality for the
-mobile apps.
+Mobile Apps (Arrow and SiliconExpert)::
+Led the project providing Arrow (which acquired SiliconExpert) with native `iOS` and `Android` apps, and built the SiliconExpert apps, backed by JSON services calling existing EJB modules and Oracle DB.
 
-SiliconExpert Mobile App::
-Building the Company’s `iOS`/`Android` Mobile Application front end and
-build a JSON Service backed by an EJB module connecting to Oracle DB.
+Avago and Exar Integrations::
+Integrated company services into customer websites, including the Avago PartFinder widget, hosted on our domain and embedded in the customer's app, handling the same-origin policy and browsers back to IE6.
+Converted PartFinder into `Android` and `iOS` apps, exposing its business layer as JSON services using a custom home-built framework.
 
-Avago PartFinder Project::
-Integration of some of our services into customer's website through a
-Widget that is hosted on our domain and deployed into the customer's Web
-App. The work includes running cross-site JavaScript (Same-origin
-policy) and many other challenges to make it work on Almost all browsers
-starting from IE6.0.
+Search and Design Tools::
+Built `MainSearch`, a web tool to search, create, edit and delete Lucene indexes, and `Design Center`, a reference design search application for electronic engineers, including SEO and crawling for Ajax applications.
 
-Avago PartFinder Mobile App::
-Converting Avago Application into a Mobile Application(`Android` and `iOS`).
-The work included converts the Business layer into JSON Services using a
-custom home-build framework and then consume the JSON services using
-Mobile Apps. +
-
-Exar Project::
-Integration of some of our services into customer's website.
-
-MainSearch::
-A Lucene Manager tool; a tool with a Web-based interface to allow users to search/create/edit/delete indexes.
-
-Design Center::
-Web Application for Electronic Engineers to search for reference designs and other staff they need in designing Electronic Circuits. +
-The work includes investigating on the issue of Search engine optimization (SEO) and crawling for Ajax Applications.
+XMPP Client::
+Customized Spark, the open source cross-platform Jabber client, and delivered its Windows installation package using install4j/IzPack.
 
 .Technologies used including:
-`EJB`, `JPA`, `Servlets`, `JSPs`, Custom tags, Filters, `XML`, `JAX-WS`, `Apache Axis`, `GWT`, `JSON`, `JAX-WS`, `Javascript`,
- `Apache Lucene`, `Apache Solr`, `Android SDK`, `iOS`, `Oracle DB`, `Oracle App Server`,
-`Apache Tomcat`, `Spring-jms`, `git`, `Intellij IDEA`, `Eclipse`, `JIRA`, `Jenkins` and `YouTrack`.
+`Java EE`, `EJB`, `JPA`, `Servlets`, `JSPs`, custom tags, filters, `XML`, `JAX-WS`, `Apache Axis`, `GWT`, `JSON`, `JavaScript`,
+`Apache Lucene`, `Apache Solr`, `Android SDK`, `iOS`, `Oracle DB`, `Oracle App Server`, `Apache Tomcat`, `Spring-jms`,
+`git`, `IntelliJ IDEA`, `Eclipse`, `JIRA`, `Jenkins` and `YouTrack`.
 
-==== Software Engineer
-===== CyberSource a VISA Company
-__April 2009 – Nov 2010 +
+==== CyberSource a VISA Company
+===== Software Engineer
+__April 2009 – Oct 2010 +
 Cairo, Egypt__
 
 Headquartered in Mountain View, California, is a leading provider of electronic payment and risk management services.
 
-* I was responsible for design and implement payment solutions.
-* Worked with payment services like, Auth, Bill, Credit, Refund, many of PayPal Services and others.
-* Develop solutions using `Java`, `C`, `Servlets`, `XML`, `XSLT`, `XPath`, `JPos`, `JBoss`, `Linux`, `Rational ClearCase` and `AccuRev`.
-* Fixed Major encoding issue in China PayEase gateway simulator.
-* Worked on many PayPal bug fixes. (PayPal EC and Button create service)
-* Worked on bug fixes for other Payment gateways as well including Paymentech and APACS30 gateways.
+* Designed and implemented payment services: authorization, billing, credit, refunds and many PayPal services.
+* Fixed a major encoding issue in the China PayEase gateway simulator.
+* Fixed bugs for payment gateways including PayPal (Express Checkout and button creation), Paymentech and APACS30.
+* Used `Java`, `C`, `Servlets`, `XML`, `XSLT`, `XPath`, `JPos`, `JBoss`, `Linux`, `Rational ClearCase` and `AccuRev`.
 
-==== Software Engineer
-===== ElRowad
+==== ElRowad
+===== Software Engineer
 __Jan 2009 – April 2009 +
 Cairo, Egypt__ +
-Responsible for the Design and Implementation of company's own Stock Management software
+Designed and implemented the company's own stock management software.
 
 === Education
 
@@ -203,31 +184,16 @@ License: https://candidate.peoplecert.org/MobileReports.aspx?id=68494EE721B91488
 
 === Skills
 
-* Good understanding of OOP & Functional style programming.
-* Good understanding Test Driven Development and Unit, Integration, E2E Testing.
-* Agile Methodologies - Scrum, Kanban.
-* Good understanding of type theory and the programming paradigm.
-* Good knowledge in Linux Configuration & shell scripting.
-* Basic understanding of the some compilers architecture, e.g. `GCC`, `LLVM`, `GraalVM` and others.
-* Distributed Programming, messaging, stream processing and data pipelines (`RabbitMQ`, `Kafka`, `JMS` and `Apache NiFi`).
-* Good background in Web Services (SOAP-based and REST) and `XML` (`SAX`, `DOM`, `XSLT`, `XPath`).
-* Experience Mobile Programming (Android / iOS).
-* Experience with full-Stack Web Development (`Angular`, `Vue.js`, `Mustache.js`, and others).
-* Good understand parallelism and concurrency and related patterns (e.g. CSP) and its implementations in golang and kotlin.
-* Basic knowledge Linux programming (syscalls, filesystems, namespaces and others).
-* Basic understanding of the different storage types (object, block, file) and its use cases.
-* Basic understanding Hypervisors and containerization (the theory and practices).
-* Good understanding of RDBMS, NoSQL databases, Big Data and Database Sharding techniques.
-* Basic knowledge and experience about NoSQL solutions such as `MongoDB`, `Redis`, `Cassandra` and `Couchbase`.
-* Experience with Searching solutions (`Apache Lucene`/`Solr`).
-* Familiarity with Big Data and Stream processing solutions such as `Apache Hadoop`, `Hive`, and `Apache Spark`.
-* Experience in different RDBMS - `Oracle`, `SQL Server`, `MySQL`, `PostgreSQL`.
-* Basic understanding of Unicode and other related char encoding standards.
-* Basic understanding of OSI model and related protocols (`TCP`, `UDP`, `DNS`, `ARP`, `FTP`, `SSH`, `TLS`), and basic knowledge about networking tools like iptables, wireshark, tcpdump, and more.
-* Understanding of `OIDC` and `OAuth 2.0` protocols.
-* Good understanding of digital cryptography.
-* Hands-on experience in `Jenkins`, `Ansible`, `Bitbucket` pipelines, `Docker`, `Docker Compose`, `Kubernetes`, `k3s`, `GCP` and `AWS`.
-* Basic knowledge about Data analysis using Python `Pandas`.
+* *Leadership and delivery:* managing engineering and QA teams, technical strategy, roadmaps with product stakeholders, presales and RFPs, Agile (Scrum, Kanban).
+* *Architecture and integration:* modular monoliths, microservices, distributed systems, API gateways, Web Services (REST and SOAP), `XML` (`SAX`, `DOM`, `XSLT`, `XPath`), TOGAF.
+* *Programming:* OOP and functional styles, type theory and programming paradigms, parallelism and concurrency patterns (e.g. CSP) in `Golang` and `Kotlin`, compiler architecture (`GCC`, `LLVM`, `GraalVM`).
+* *Application development:* `Java`, `Kotlin` (including Multiplatform), `Spring Boot`, `Spring Cloud`, full-stack web (`Angular`, `Vue.js`, `Mustache.js`), mobile (Android and iOS).
+* *Data:* RDBMS (`Oracle`, `SQL Server`, `MySQL`, `PostgreSQL`), NoSQL (`MongoDB`, `Redis`, `Cassandra`, `Couchbase`), database sharding, search (`Apache Lucene`/`Solr`), big data (`Apache Hadoop`, `Hive`, `Apache Spark`), data analysis with `Pandas`.
+* *Messaging and streaming:* messaging, stream processing and data pipelines (`RabbitMQ`, `Kafka`, `JMS`, `Apache NiFi`).
+* *Cloud and DevOps:* `Kubernetes`, `k3s`, `OpenShift`, `Docker`, `Docker Compose`, `AWS`, `GCP`, `Jenkins`, `Ansible`, `Bitbucket` pipelines, hypervisors and containerization, storage types (object, block, file).
+* *Systems and networking:* Linux configuration, shell scripting and systems programming (syscalls, filesystems, namespaces), OSI model and protocols (`TCP`, `UDP`, `DNS`, `ARP`, `FTP`, `SSH`, `TLS`), tools such as `iptables`, `Wireshark` and `tcpdump`.
+* *Security:* `OIDC`, `OAuth 2.0`, digital cryptography, character encoding (Unicode and related standards).
+* *Quality:* Test Driven Development, unit, integration and E2E testing, code review.
 
 === Technical Reviews
 
@@ -258,7 +224,7 @@ Opinionated Devops Pipeline in YAML based on Jenkins.
 The smart virtual machines manager.
 
 * https://github.com/mhewedy/SBO-video-extension[SBO-video-extension icon:github[],role=external,window=_blank]
-Safari Books Online Video Downloder Extension to Google Chrome.
+Safari Books Online Video Downloader Extension to Google Chrome.
 
 * https://github.com/mhewedy/spwrap[spwrap icon:github[],role=external,window=_blank]
 Simple Stored Procedure call wrapper with no framework dependencies.
@@ -284,14 +250,14 @@ The MS Exchange meeting organizer
 __April 2019 – Present +
 Riyadh, Saudi Arabia__
 
-The Riyadh Java Meetup is a meetup concerted about Java and the JVM,
-with the main focus is on Spring framework and spring boot.
+The Riyadh Java Meetup is a meetup concerned with Java and the JVM,
+with the main focus on Spring framework and spring boot.
 
 ==== Kubernetes in Arabic (belaraby) (Co-founder)
 __July 2020 – Present +
 Riyadh, Saudi Arabia__
 
-Where we discuss topics related to Kubernetes and its ecosystem
+A meetup where we discuss topics related to Kubernetes and its ecosystem
 
 === Languages
 
